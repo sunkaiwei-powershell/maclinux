@@ -3,6 +3,22 @@
 > **语言 / Languages**： [中文](#中文) · [English](#english) · [日本語](#日本語) · [한국어](#한국어) · [Deutsch](#deutsch)
 
 ---
+### 📥 Download Instructions / 下载提示
+
+> ⚠️ **注意：本文件一共包含 4 个分卷，必须将 .001 到 .004 全部下载，并放在同一个文件夹内，使用 7-Zip 或 WinRAR 解压才能使用！**
+>
+> ⚠️ **IMPORTANT: This release contains 4 split volumes. You MUST download ALL 4 files (.001 to .004), place them in the same folder, and extract them using 7-Zip or WinRAR.**
+
+#### 🇨🇳 中文说明
+*   **下载速度过慢？** 推荐使用 **Watt Toolkit**，或使用我们的 [GitHub 下载加速镜像站项目](https://github.com/sunkaiwei-powershell/github-download-accelarate)。
+*   **想要免解压直接下载？** 请访问我们的 [官网](https://maclinux-nuxmonuz.edgeone.cool/) 或 [123云盘通道](https://1856247639.share.123pan.cn/123pan/3cDDvd-Ee6Qh)，获取完整的单文件 ISO 镜像。
+
+#### 🇬🇧 English Instructions
+*   **Slow download speed?** We recommend using **Watt Toolkit**, or check out our [GitHub Download Accelerator](https://github.com/sunkaiwei-powershell/github-download-accelarate) mirror project.
+*   **Want a single file without extracting?** Please visit our [Official Website](https://maclinux-nuxmonuz.edgeone.cool/) or [123 Cloud Drive](https://1856247639.share.123pan.cn/123pan/3cDDvd-Ee6Qh) to download the complete single ISO image directly.
+
+---
+**SHA-256 Checksum:** `9aaab7e5e6eb085ece9c6cc25d3ebc27f93380a276b6336e866c91bb9ef12f5a`
 
 ## 中文
 
