@@ -5,9 +5,9 @@
 ---
 ### 📥 Download Instructions / 下载提示
 
-> ⚠️ **注意：本文件一共包含 4 个分卷，必须将 .001 到 .004 全部下载，并放在同一个文件夹内，使用 7-Zip 或 WinRAR 解压才能使用！**
+> ⚠️ **注意：本文件一共包含 4 个分卷，必须将 .001 到 .004 全部下载，并放在同一个文件夹内，使用 7-Zip 或 WinRAR 解压才能使用！（也可以直接用下方的「一键下载器」，自动下载、合并并校验）**
 >
-> ⚠️ **IMPORTANT: This release contains 4 split volumes. You MUST download ALL 4 files (.001 to .004), place them in the same folder, and extract them using 7-Zip or WinRAR.**
+> ⚠️ **IMPORTANT: This release contains 4 split volumes. You MUST download ALL 4 files (.001 to .004), place them in the same folder, and extract them using 7-Zip or WinRAR. (Or simply use the one-click downloader below — it downloads, merges and verifies for you.)**
 
 #### 🇨🇳 中文说明
 *   **下载速度过慢？** 推荐使用 **Watt Toolkit**，或使用我们的 [GitHub 下载加速镜像站项目](https://github.com/sunkaiwei-powershell/github-download-accelarate)。
@@ -17,8 +17,34 @@
 *   **Slow download speed?** We recommend using **Watt Toolkit**, or check out our [GitHub Download Accelerator](https://github.com/sunkaiwei-powershell/github-download-accelarate) mirror project.
 *   **Want a single file without extracting?** Please visit our [Official Website](https://maclinux-nuxmonuz.edgeone.cool/) or [123 Cloud Drive](https://1856247639.share.123pan.cn/123pan/3cDDvd-Ee6Qh) to download the complete single ISO image directly.
 
+#### 🚀 一键下载（推荐，无需手动合并）
+
+下载本 Release 里的 **`maclinux-downloader-v1.2.0.exe`**，双击打开后点「**一键下载 ISO**」即可：
+
+1. 自动读取最新 Release，识别全部分卷（`.001` / `.002` / …，卷数自适应）；
+2. 自动测速 90+ 个 GitHub 镜像站，选出最快线路；
+3. 逐卷下载，支持断点续传、失败自动换镜像、下载中动态切换更快的镜像；
+4. 全部分卷下载完成后自动按序合并成 `maclinux-1.0.iso`，并校验 SHA-256；
+5. 完成后弹窗提示，ISO 默认保存到「下载」文件夹，可直接挂虚拟机或写入 U 盘。
+
+> 该下载器基于我们的开源项目 [GitHub 下载加速器](https://github.com/sunkaiwei-powershell/github-download-accelarate) 的镜像测速与下载内核改造，专为 maclinux 定制：一个按钮完成「下载 → 合并 → 校验」。
+> 需要约 12 GB 空闲磁盘（分卷 + 合并后的 ISO），合并校验通过后可勾选自动删除分卷。
+
+#### 🚀 One-click download (recommended, no manual merging)
+
+Download **`maclinux-downloader-v1.2.0.exe`** from this release, double-click it, then click **“一键下载 ISO”**:
+
+1. Reads the latest release and discovers every split part (`.001` / `.002` / …, any part count);
+2. Speed-tests 90+ GitHub mirrors and picks the fastest one;
+3. Downloads part by part with resume, automatic mirror fallback and live mirror switching;
+4. Merges all parts into `maclinux-1.0.iso` in order and verifies SHA-256 automatically;
+5. Saves the ISO to your Downloads folder — ready for a VM or a USB stick.
+
+> The downloader is a maclinux-specific build on top of our open-source [GitHub Download Accelerator](https://github.com/sunkaiwei-powershell/github-download-accelarate) (mirror testing / download core unchanged). One button does download → merge → verify.
+> About 12 GB of free disk space is needed (parts + final ISO); parts can be deleted automatically after merging and verification.
+
 ---
-**SHA-256 Checksum:** `9aaab7e5e6eb085ece9c6cc25d3ebc27f93380a276b6336e866c91bb9ef12f5a`
+**SHA-256 Checksum (maclinux-1.0.iso):** `824da302e0ccd631cc271fe55c43b112ad9dbf5a70e62f936570d6da9eae43f3`
 
 ## 中文
 
@@ -61,10 +87,10 @@ certutil -hashfile maclinux-1.0.iso SHA256
 
 | 分卷 | 大小 | SHA-256 |
 |---|---|---|
-| `maclinux-1.0.iso.001` | 1,500,000,000 | `{{P1_SHA256}}` |
-| `maclinux-1.0.iso.002` | 1,500,000,000 | `{{P2_SHA256}}` |
-| `maclinux-1.0.iso.003` | 1,500,000,000 | `{{P3_SHA256}}` |
-| `maclinux-1.0.iso.004` | 1,156,215,552 | `{{P4_SHA256}}` |
+| `maclinux-1.0.iso.001` | 1,500,000,000 | `9037001deb516e2a2ddd69a94e642caa1039b32aaa89b5a96c3496e1e3a73b1e` |
+| `maclinux-1.0.iso.002` | 1,500,000,000 | `5b8fd25423f980b30d877ea6af32be978bc0e717821651b93078f094da32d7dc` |
+| `maclinux-1.0.iso.003` | 1,500,000,000 | `efc88c732fd3a929af76a4e944113427334b549e0276ca320ec1b9e71d2d2b8b` |
+| `maclinux-1.0.iso.004` | 1,156,215,552 | `6a56edcfc7510cddd42b1047e8110dc03fbbc6a6a1f0bfc203742e2e54f7db07` |
 
 ### 怎么启动
 - **虚拟机（推荐，已实测）**：VMware 新建虚拟机（客户机选 Linux / Ubuntu 64 位）→ CD/DVD 指向合并后的 ISO → 直接开机。建议 **4 GB 以上内存、2~4 个 CPU 核心**；要毛玻璃和动画流畅，请启用 **3D 加速**（镜像已预装 open-vm-tools / open-vm-tools-desktop）。**每次测试前请完全关机，不要挂起或恢复旧快照。**
@@ -126,6 +152,7 @@ maclinux-doctor
 ### 许可与致谢
 - **本项目原创部分**（构建流水线、任务管理器、动画/向导、视频壁纸插件、各脚本）：**CC BY-NC-SA 4.0**（署名 · 非商业 · 相同方式共享）
 - **第三方组件**（版权归各自作者，遵循其原始许可）：Kubuntu 24.04 / KDE Plasma 5.27 / Latte Dock / WhiteSur-kde 与 WhiteSur SDDM 主题（vinceliuice）/ Klassy / NASA 航拍视频素材（公有领域）
+- **下载器**：基于我们的开源项目 [GitHub 下载加速器](https://github.com/sunkaiwei-powershell/github-download-accelarate)（MIT）改造，镜像测速、断点续传与动态切换逻辑沿用原项目
 - 本镜像不含任何 Apple 官方资源；macOS 相关素材均为社区复刻主题，仅供个人学习与美化
 
 ---
@@ -171,10 +198,10 @@ It must match the whole-image SHA-256 above. Per-part hashes:
 
 | Part | Size (bytes) | SHA-256 |
 |---|---|---|
-| `maclinux-1.0.iso.001` | 1,500,000,000 | `{{P1_SHA256}}` |
-| `maclinux-1.0.iso.002` | 1,500,000,000 | `{{P2_SHA256}}` |
-| `maclinux-1.0.iso.003` | 1,500,000,000 | `{{P3_SHA256}}` |
-| `maclinux-1.0.iso.004` | 1,156,215,552 | `{{P4_SHA256}}` |
+| `maclinux-1.0.iso.001` | 1,500,000,000 | `9037001deb516e2a2ddd69a94e642caa1039b32aaa89b5a96c3496e1e3a73b1e` |
+| `maclinux-1.0.iso.002` | 1,500,000,000 | `5b8fd25423f980b30d877ea6af32be978bc0e717821651b93078f094da32d7dc` |
+| `maclinux-1.0.iso.003` | 1,500,000,000 | `efc88c732fd3a929af76a4e944113427334b549e0276ca320ec1b9e71d2d2b8b` |
+| `maclinux-1.0.iso.004` | 1,156,215,552 | `6a56edcfc7510cddd42b1047e8110dc03fbbc6a6a1f0bfc203742e2e54f7db07` |
 
 ### How to boot
 - **Virtual machine (tested)** — VMware: create a Linux / Ubuntu 64-bit VM, point CD/DVD at the joined ISO, power on. **4 GB+ RAM, 2–4 vCPUs**; enable **3D acceleration** for smooth blur/animations (open-vm-tools is preinstalled). **Fully shut the VM down between tests — do not resume an old snapshot.**
@@ -233,6 +260,7 @@ It prints the ISO identity, Dock process, layout launchers, component presence a
 ### License & credits
 - **Original work of this project** (build pipeline, task manager, animation/wizard, video-wallpaper plugin, scripts): **CC BY-NC-SA 4.0**
 - **Third-party** (respective licenses): Kubuntu 24.04 / KDE Plasma 5.27 / Latte Dock / WhiteSur-kde & WhiteSur SDDM themes (vinceliuice) / Klassy / NASA aerial footage (public domain)
+- **Downloader**: built on our open-source [GitHub Download Accelerator](https://github.com/sunkaiwei-powershell/github-download-accelarate) (MIT); mirror testing, resumable downloads and live switching logic are reused as-is
 - No Apple assets are included; all macOS-like assets are community recreations for personal use
 
 ---
@@ -278,10 +306,10 @@ certutil -hashfile maclinux-1.0.iso SHA256
 
 | 分割 | サイズ（バイト） | SHA-256 |
 |---|---|---|
-| `maclinux-1.0.iso.001` | 1,500,000,000 | `{{P1_SHA256}}` |
-| `maclinux-1.0.iso.002` | 1,500,000,000 | `{{P2_SHA256}}` |
-| `maclinux-1.0.iso.003` | 1,500,000,000 | `{{P3_SHA256}}` |
-| `maclinux-1.0.iso.004` | 1,156,215,552 | `{{P4_SHA256}}` |
+| `maclinux-1.0.iso.001` | 1,500,000,000 | `9037001deb516e2a2ddd69a94e642caa1039b32aaa89b5a96c3496e1e3a73b1e` |
+| `maclinux-1.0.iso.002` | 1,500,000,000 | `5b8fd25423f980b30d877ea6af32be978bc0e717821651b93078f094da32d7dc` |
+| `maclinux-1.0.iso.003` | 1,500,000,000 | `efc88c732fd3a929af76a4e944113427334b549e0276ca320ec1b9e71d2d2b8b` |
+| `maclinux-1.0.iso.004` | 1,156,215,552 | `6a56edcfc7510cddd42b1047e8110dc03fbbc6a6a1f0bfc203742e2e54f7db07` |
 
 ### 起動方法
 - **仮想マシン（動作確認済み）** — VMware で Linux / Ubuntu 64bit の VM を作成 → CD/DVD に結合後の ISO を指定 → 起動。**メモリ 4 GB 以上、CPU 2〜4 コア**を推奨。すりガラスとアニメーションを滑らかにするには **3D アクセラレーション**を有効に（open-vm-tools はプリインストール済み）。**検証のたびに完全シャットダウンし、古いスナップショットを復元しないでください。**
@@ -340,6 +368,7 @@ ISO の識別情報、Dock プロセス、ランチャー一覧、コンポー�
 ### ライセンスと謝辞
 - **本プロジェクトのオリジナル部分**（ビルドパイプライン、タスクマネージャー、アニメーション／ウィザード、動画壁紙プラグイン、各スクリプト）：**CC BY-NC-SA 4.0**
 - **サードパーティ**（各原著者のライセンスに従います）：Kubuntu 24.04 / KDE Plasma 5.27 / Latte Dock / WhiteSur-kde・WhiteSur SDDM テーマ（vinceliuice）/ Klassy / NASA 空撮素材（パブリックドメイン）
+- **ダウンローダー**：オープンソースの [GitHub ダウンロードアクセラレーター](https://github.com/sunkaiwei-powershell/github-download-accelarate)（MIT）を maclinux 向けに改修。ミラー計測・レジューム・動的切替のロジックは原プロジェクトのまま
 - Apple 公式素材は含みません。macOS 風素材は個人利用を目的としたコミュニティ再現です
 
 ---
@@ -385,10 +414,10 @@ certutil -hashfile maclinux-1.0.iso SHA256
 
 | 분할 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| `maclinux-1.0.iso.001` | 1,500,000,000 | `{{P1_SHA256}}` |
-| `maclinux-1.0.iso.002` | 1,500,000,000 | `{{P2_SHA256}}` |
-| `maclinux-1.0.iso.003` | 1,500,000,000 | `{{P3_SHA256}}` |
-| `maclinux-1.0.iso.004` | 1,156,215,552 | `{{P4_SHA256}}` |
+| `maclinux-1.0.iso.001` | 1,500,000,000 | `9037001deb516e2a2ddd69a94e642caa1039b32aaa89b5a96c3496e1e3a73b1e` |
+| `maclinux-1.0.iso.002` | 1,500,000,000 | `5b8fd25423f980b30d877ea6af32be978bc0e717821651b93078f094da32d7dc` |
+| `maclinux-1.0.iso.003` | 1,500,000,000 | `efc88c732fd3a929af76a4e944113427334b549e0276ca320ec1b9e71d2d2b8b` |
+| `maclinux-1.0.iso.004` | 1,156,215,552 | `6a56edcfc7510cddd42b1047e8110dc03fbbc6a6a1f0bfc203742e2e54f7db07` |
 
 ### 부팅 방법
 - **가상 머신(권장, 검증됨)** — VMware 에서 Linux / Ubuntu 64비트 VM 생성 → CD/DVD 를 합친 ISO 로 지정 → 전원 켜기. **메모리 4GB 이상, CPU 2~4 코어** 권장. 블러와 애니메이션을 부드럽게 보려면 **3D 가속**을 켜세요(open-vm-tools 사전 설치됨). **테스트 전에는 항상 완전히 종료하고, 이전 스냅샷을 복원하지 마세요.**
@@ -447,6 +476,7 @@ ISO 식별 정보, Dock 프로세스, 런처 목록, 구성 요소 존재 여부
 ### 라이선스 및 감사
 - **본 프로젝트의 원본 부분**(빌드 파이프라인, 작업 관리자, 애니메이션/마법사, 동영상 배경화면 플러그인, 각 스크립트): **CC BY-NC-SA 4.0**
 - **서드파티**(각 저작자의 라이선스를 따름): Kubuntu 24.04 / KDE Plasma 5.27 / Latte Dock / WhiteSur-kde · WhiteSur SDDM 테마(vinceliuice) / Klassy / NASA 항공 촬영 소재(퍼블릭 도메인)
+- **다운로더**: 오픈소스 [GitHub 다운로드 가속기](https://github.com/sunkaiwei-powershell/github-download-accelarate)(MIT)를 maclinux 전용으로 개조. 미러 측정·이어받기·동적 전환 로직은 원 프로젝트 그대로
 - Apple 공식 리소스는 포함하지 않습니다. macOS 스타일 소재는 개인적 사용을 위한 커뮤니티 재현물입니다
 
 ---
@@ -492,10 +522,10 @@ Muss mit dem Gesamt-SHA-256 oben übereinstimmen. SHA-256 je Teil:
 
 | Teil | Größe (Bytes) | SHA-256 |
 |---|---|---|
-| `maclinux-1.0.iso.001` | 1.500.000.000 | `{{P1_SHA256}}` |
-| `maclinux-1.0.iso.002` | 1.500.000.000 | `{{P2_SHA256}}` |
-| `maclinux-1.0.iso.003` | 1.500.000.000 | `{{P3_SHA256}}` |
-| `maclinux-1.0.iso.004` | 1.156.215.552 | `{{P4_SHA256}}` |
+| `maclinux-1.0.iso.001` | 1.500.000.000 | `9037001deb516e2a2ddd69a94e642caa1039b32aaa89b5a96c3496e1e3a73b1e` |
+| `maclinux-1.0.iso.002` | 1.500.000.000 | `5b8fd25423f980b30d877ea6af32be978bc0e717821651b93078f094da32d7dc` |
+| `maclinux-1.0.iso.003` | 1.500.000.000 | `efc88c732fd3a929af76a4e944113427334b549e0276ca320ec1b9e71d2d2b8b` |
+| `maclinux-1.0.iso.004` | 1.156.215.552 | `6a56edcfc7510cddd42b1047e8110dc03fbbc6a6a1f0bfc203742e2e54f7db07` |
 
 ### Starten
 - **Virtuelle Maschine (getestet)** — VMware: VM als Linux / Ubuntu 64-Bit anlegen, CD/DVD auf das zusammengefügte ISO zeigen, einschalten. Empfohlen: **4 GB+ RAM, 2–4 vCPUs**; für flüssigen Blur/Animationen **3D-Beschleunigung** aktivieren (open-vm-tools ist vorinstalliert). **Vor jedem Test die VM vollständig herunterfahren — keine alten Snapshots fortsetzen.**
@@ -554,4 +584,5 @@ Es zeigt ISO-Identität, Dock-Prozess, Launcher-Liste, Komponenten und das Ende 
 ### Lizenz & Danksagung
 - **Eigene Teile dieses Projekts** (Build-Pipeline, Task-Manager, Animation/Assistent, Video-Wallpaper-Plugin, Skripte): **CC BY-NC-SA 4.0**
 - **Drittanbieter** (jeweils eigene Lizenz): Kubuntu 24.04 / KDE Plasma 5.27 / Latte Dock / WhiteSur-kde & WhiteSur-SDDM-Themes (vinceliuice) / Klassy / NASA-Luftaufnahmen (Public Domain)
+- **Downloader**: basiert auf unserem Open-Source-Projekt [GitHub Download Accelerator](https://github.com/sunkaiwei-powershell/github-download-accelarate) (MIT); Mirror-Messung, Resume und dynamisches Umschalten stammen unverändert aus dem Original
 - Es sind keine Apple-Assets enthalten; alle macOS-artigen Assets sind Community-Nachbauten für den privaten Gebrauch
